@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>郑相炫｜粉丝站</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Microsoft Yahei",sans-serif;}
+:root{--text-brown:#6b4423;--bg:#fff3dd;--card:#ffffff;--accent:#d8a878;}
+body{background:var(--bg);color:var(--text-brown);min-height:100vh;}
+header{text-align:center;padding:40px 20px;background:linear-gradient(180deg,#ffebcd,var(--bg));}
+header h1{font-size:28px;margin-bottom:8px;}
+header p{opacity:0.85;font-size:15px;}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:18px 16px;background:#fff8ec;}
+nav button{border:none;background:var(--accent);color:white;padding:10px 18px;border-radius:8px;font-size:15px;cursor:pointer;}
+nav button:hover{opacity:0.85;}
+.container{max-width:800px;margin:24px auto;padding:0 16px;}
+.section{background:var(--card);border-radius:12px;padding:24px;margin-bottom:18px;box-shadow:0 2px 8px #00000010;display:none;}
+.section.active{display:block;}
+.section h2{margin-bottom:14px;font-size:20px;border-left:4px solid var(--accent);padding-left:10px;}
+.info-item{margin:8px 0;line-height:1.7;}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto‑fill,minmax(140px,1fr));gap:12px;margin-top:12px;}
+.gallery-item{background:#f7e9d7;border-radius:8px;height:140px;display:flex;align-items:center;justify-content:center;color:#997755;}
+footer{text-align:center;padding:30px 10px;font-size:13px;opacity:0.75;margin-top:40px;}
+.player-box{margin-top:12px;padding:12px;background:#fff8ec;border-radius:8px;}
+</style>
+</head>
+<body>
+<header>
+<h1>郑相炫 JEONG SANGHYEON</h1>
+<p>Fan Site｜粉丝专题页</p>
+</header>
+<nav>
+<button data‑target="about">人物简介</button>
+<button data‑target="profile">档案资料</button>
+<button data‑target="gallery">图片相册</button>
+<button data‑target="media">影音相关</button>
+</nav>
+<div class="container">
+<div class="section active" id="about">
+<h2>人物简介</h2>
+<div class="info-item">郑相炫（정상현），男，2006年12月28日出生，身高180cm。BOYS PLANET选手，凭借亮眼外形与舞台表现力收获很多粉丝喜爱。</div>
+<div class="info-item">本页面为粉丝自制专题网页。</div>
+</div>
+
+<div class="section" id="profile">
+<h2>档案资料</h2>
+<div class="info-item">✨ 姓名：郑相炫 (정상현 / Jeong Sanghyeon)</div>
+<div class="info-item">✨ 生日：2006‑12‑28</div>
+<div class="info-item">✨ 身高：180cm</div>
+<div class="info-item">✨ 职业：练习生 / 艺人</div>
+<div class="info-item">✨ 代表节目：BOYS PLANET</div>
+</div>
+
+<div class="section" id="gallery">
+<h2>图片相册</h2>
+<div class="gallery-grid">
+<div class="gallery-item">图片占位</div>
+<div class="gallery-item">图片占位</div>
+<div class="gallery-item">图片占位</div>
+<div class="gallery-item">图片占位</div>
+</div>
+<div style="margin‑top:10px;font‑size:13px;opacity:0.7;">后续你可以自行替换为图片链接</div>
+</div>
+
+<div class="section" id="media">
+<h2>影音相关</h2>
+<div class="player-box">
+<p>舞台、直拍、物料相关内容区</p>
+<p style="margin‑top:8px;font‑size:13px;opacity:0.7;">可后续嵌入视频链接</p>
+</div>
+</div>
+</div>
+
+<footer>Fan made · 非官方粉丝站</footer>
+
+<script>
+const btns=document.querySelectorAll("nav button");
+const sections=document.querySelectorAll(".section");
+btns.forEach(b=>{
+b.addEventListener("click",()=>{
+let tid=b.getAttribute("data‑target");
+sections.forEach(s=>s.classList.remove("active"));
+document.getElementById(tid).classList.add("active");
+})
+})
+</script>
+</body>
+</html>
